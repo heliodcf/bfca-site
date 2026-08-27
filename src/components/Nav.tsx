@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { assetPath } from "@/lib/asset-path";
 import { cn } from "@/lib/cn";
 
 const ENROLL_FL_URL = "https://pdf.ac/OI8lnt0Q";
@@ -36,7 +37,7 @@ export default function Nav() {
       <div className="mx-auto flex h-full max-w-7xl items-center justify-between px-6 md:px-12">
         <Link href="/" className="flex items-center" aria-label="Believers Faith Christian Academy, homepage">
           <Image
-            src="/images/brand/bfca-wordmark.png"
+            src={assetPath("/images/brand/bfca-wordmark.png")}
             alt="Believers Faith Christian Academy"
             width={826}
             height={151}

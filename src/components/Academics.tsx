@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { motion, useReducedMotion } from "motion/react";
+import { assetPath } from "@/lib/asset-path";
 import { fadeUp, staggerContainer } from "@/lib/motion-variants";
 
 const PROGRAMS = [
@@ -80,7 +81,7 @@ export default function Academics() {
             >
               <div className="relative aspect-[3/2] overflow-hidden rounded-lg m-2">
                 <Image
-                  src={program.image}
+                  src={assetPath(program.image)}
                   alt={`${program.title} students at Believers Faith Christian Academy`}
                   fill
                   sizes="(min-width: 768px) 33vw, 100vw"
@@ -111,7 +112,7 @@ export default function Academics() {
         >
           <div className="relative aspect-[3/2] overflow-hidden rounded-lg m-2 md:aspect-auto md:w-3/5 md:min-h-[420px]">
             <Image
-              src={UPPER_SCHOOL.image}
+              src={assetPath(UPPER_SCHOOL.image)}
               alt="Upper School students at Believers Faith Christian Academy"
               fill
               sizes="(min-width: 768px) 60vw, 100vw"

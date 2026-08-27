@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { motion, useReducedMotion } from "motion/react";
 import RevealSection from "@/components/RevealSection";
+import { assetPath } from "@/lib/asset-path";
 import { fadeUp, scaleIn } from "@/lib/motion-variants";
 
 export default function Mission() {
@@ -16,7 +17,7 @@ export default function Mission() {
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-12 text-center md:flex-row md:items-center md:gap-20 md:text-left">
         <motion.div variants={scaleIn(!!reduced)} className="shrink-0">
           <Image
-            src="/images/brand/bfca-crest-icon.png"
+            src={assetPath("/images/brand/bfca-crest-icon.png")}
             alt="Believers Faith Christian Academy crest"
             width={520}
             height={470}

@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { motion, useReducedMotion } from "motion/react";
+import { assetPath } from "@/lib/asset-path";
 import { fadeUp, staggerContainer } from "@/lib/motion-variants";
 
 const ENROLL_FL_URL = "https://pdf.ac/OI8lnt0Q";
@@ -57,7 +58,7 @@ export default function Hero() {
       <div className="pt-[76px] lg:hidden">
         <div className="relative aspect-[4/3] w-full sm:aspect-[16/9]">
           <Image
-            src="/images/hero-built-on-faith.png"
+            src={assetPath("/images/hero-built-on-faith.png")}
             alt={heroAlt}
             fill
             priority
@@ -122,7 +123,7 @@ export default function Hero() {
           className="relative w-[64%] xl:w-[66%]"
         >
           <Image
-            src="/images/hero-built-on-faith.png"
+            src={assetPath("/images/hero-built-on-faith.png")}
             alt={heroAlt}
             fill
             priority

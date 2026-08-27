@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { assetPath } from "@/lib/asset-path";
 
 const NAV_COLUMNS = [
   {
@@ -29,7 +30,7 @@ export default function Footer() {
           <div>
             <div className="flex items-center gap-3">
               <Image
-                src="/images/brand/bfca-crest-icon.png"
+                src={assetPath("/images/brand/bfca-crest-icon.png")}
                 alt=""
                 width={520}
                 height={470}

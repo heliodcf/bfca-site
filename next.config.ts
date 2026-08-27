@@ -16,6 +16,11 @@ const nextConfig: NextConfig = {
   basePath,
   assetPrefix: basePath,
   trailingSlash: true,
+  // next/image's `unoptimized` src isn't rewritten under basePath
+  // automatically — components read this to prefix image paths themselves.
+  env: {
+    NEXT_PUBLIC_BASE_PATH: basePath,
+  },
   images: {
     // GitHub Pages has no server to run Next's Image Optimization API —
     // serve the pre-generated files as-is.
